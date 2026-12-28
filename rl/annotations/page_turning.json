@@ -1,0 +1,1590 @@
+{
+  "tags": [
+    "openbook",
+    "bookmark",
+    "turn page"
+  ],
+  "clips": {
+    "0": [
+      {
+        "begin_id": 110,
+        "end_id": 224,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 250,
+        "end_id": 384,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 442,
+        "end_id": 521,
+        "tag": "turn page"
+      }
+    ],
+    "1": [
+      {
+        "begin_id": 111,
+        "end_id": 225,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 251,
+        "end_id": 407,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 450,
+        "end_id": 548,
+        "tag": "turn page"
+      }
+    ],
+    "2": [
+      {
+        "begin_id": 103,
+        "end_id": 218,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 244,
+        "end_id": 387,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 434,
+        "end_id": 536,
+        "tag": "turn page"
+      }
+    ],
+    "3": [
+      {
+        "begin_id": 132,
+        "end_id": 239,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 265,
+        "end_id": 413,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 460,
+        "end_id": 630,
+        "tag": "turn page"
+      }
+    ],
+    "4": [
+      {
+        "begin_id": 104,
+        "end_id": 224,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 229,
+        "end_id": 391,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 430,
+        "end_id": 518,
+        "tag": "turn page"
+      }
+    ],
+    "5": [
+      {
+        "begin_id": 106,
+        "end_id": 236,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 262,
+        "end_id": 410,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 451,
+        "end_id": 530,
+        "tag": "turn page"
+      }
+    ],
+    "6": [
+      {
+        "begin_id": 111,
+        "end_id": 224,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 250,
+        "end_id": 463,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 486,
+        "end_id": 564,
+        "tag": "turn page"
+      }
+    ],
+    "7": [
+      {
+        "begin_id": 96,
+        "end_id": 213,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 239,
+        "end_id": 386,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 417,
+        "end_id": 496,
+        "tag": "turn page"
+      }
+    ],
+    "8": [
+      {
+        "begin_id": 110,
+        "end_id": 244,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 270,
+        "end_id": 414,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 444,
+        "end_id": 524,
+        "tag": "turn page"
+      }
+    ],
+    "9": [
+      {
+        "begin_id": 121,
+        "end_id": 216,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 242,
+        "end_id": 370,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 404,
+        "end_id": 471,
+        "tag": "turn page"
+      }
+    ],
+    "10": [
+      {
+        "begin_id": 119,
+        "end_id": 212,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 238,
+        "end_id": 362,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 400,
+        "end_id": 472,
+        "tag": "turn page"
+      }
+    ],
+    "11": [
+      {
+        "begin_id": 115,
+        "end_id": 224,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 250,
+        "end_id": 382,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 415,
+        "end_id": 474,
+        "tag": "turn page"
+      }
+    ],
+    "12": [
+      {
+        "begin_id": 113,
+        "end_id": 225,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 251,
+        "end_id": 425,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 448,
+        "end_id": 527,
+        "tag": "turn page"
+      }
+    ],
+    "13": [
+      {
+        "begin_id": 111,
+        "end_id": 225,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 251,
+        "end_id": 384,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 428,
+        "end_id": 506,
+        "tag": "turn page"
+      }
+    ],
+    "14": [
+      {
+        "begin_id": 99,
+        "end_id": 208,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 213,
+        "end_id": 331,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 371,
+        "end_id": 456,
+        "tag": "turn page"
+      }
+    ],
+    "15": [
+      {
+        "begin_id": 101,
+        "end_id": 223,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 249,
+        "end_id": 395,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 428,
+        "end_id": 510,
+        "tag": "turn page"
+      }
+    ],
+    "16": [
+      {
+        "begin_id": 107,
+        "end_id": 220,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 225,
+        "end_id": 351,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 390,
+        "end_id": 450,
+        "tag": "turn page"
+      }
+    ],
+    "17": [
+      {
+        "begin_id": 105,
+        "end_id": 215,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 220,
+        "end_id": 344,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 378,
+        "end_id": 480,
+        "tag": "turn page"
+      }
+    ],
+    "18": [
+      {
+        "begin_id": 95,
+        "end_id": 214,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 240,
+        "end_id": 403,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 433,
+        "end_id": 516,
+        "tag": "turn page"
+      }
+    ],
+    "19": [
+      {
+        "begin_id": 105,
+        "end_id": 231,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 257,
+        "end_id": 409,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 437,
+        "end_id": 527,
+        "tag": "turn page"
+      }
+    ],
+    "20": [
+      {
+        "begin_id": 115,
+        "end_id": 237,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 263,
+        "end_id": 386,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 429,
+        "end_id": 524,
+        "tag": "turn page"
+      }
+    ],
+    "21": [
+      {
+        "begin_id": 115,
+        "end_id": 245,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 271,
+        "end_id": 406,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 429,
+        "end_id": 513,
+        "tag": "turn page"
+      }
+    ],
+    "22": [
+      {
+        "begin_id": 118,
+        "end_id": 250,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 276,
+        "end_id": 413,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 453,
+        "end_id": 536,
+        "tag": "turn page"
+      }
+    ],
+    "23": [
+      {
+        "begin_id": 92,
+        "end_id": 217,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 243,
+        "end_id": 376,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 411,
+        "end_id": 477,
+        "tag": "turn page"
+      }
+    ],
+    "24": [
+      {
+        "begin_id": 106,
+        "end_id": 204,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 230,
+        "end_id": 382,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 413,
+        "end_id": 486,
+        "tag": "turn page"
+      }
+    ],
+    "25": [
+      {
+        "begin_id": 104,
+        "end_id": 237,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 263,
+        "end_id": 414,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 454,
+        "end_id": 526,
+        "tag": "turn page"
+      }
+    ],
+    "26": [
+      {
+        "begin_id": 115,
+        "end_id": 241,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 267,
+        "end_id": 408,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 449,
+        "end_id": 543,
+        "tag": "turn page"
+      }
+    ],
+    "27": [
+      {
+        "begin_id": 99,
+        "end_id": 224,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 250,
+        "end_id": 379,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 418,
+        "end_id": 484,
+        "tag": "turn page"
+      }
+    ],
+    "28": [
+      {
+        "begin_id": 94,
+        "end_id": 206,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 232,
+        "end_id": 373,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 401,
+        "end_id": 462,
+        "tag": "turn page"
+      }
+    ],
+    "29": [
+      {
+        "begin_id": 94,
+        "end_id": 213,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 218,
+        "end_id": 341,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 379,
+        "end_id": 452,
+        "tag": "turn page"
+      }
+    ],
+    "30": [
+      {
+        "begin_id": 84,
+        "end_id": 221,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 226,
+        "end_id": 364,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 394,
+        "end_id": 455,
+        "tag": "turn page"
+      }
+    ],
+    "31": [
+      {
+        "begin_id": 83,
+        "end_id": 202,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 207,
+        "end_id": 344,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 386,
+        "end_id": 483,
+        "tag": "turn page"
+      }
+    ],
+    "32": [
+      {
+        "begin_id": 107,
+        "end_id": 222,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 227,
+        "end_id": 371,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 406,
+        "end_id": 487,
+        "tag": "turn page"
+      }
+    ],
+    "33": [
+      {
+        "begin_id": 94,
+        "end_id": 198,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 203,
+        "end_id": 337,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 363,
+        "end_id": 457,
+        "tag": "turn page"
+      }
+    ],
+    "34": [
+      {
+        "begin_id": 89,
+        "end_id": 220,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 225,
+        "end_id": 375,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 408,
+        "end_id": 500,
+        "tag": "turn page"
+      }
+    ],
+    "35": [
+      {
+        "begin_id": 80,
+        "end_id": 193,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 198,
+        "end_id": 316,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 351,
+        "end_id": 417,
+        "tag": "turn page"
+      }
+    ],
+    "36": [
+      {
+        "begin_id": 96,
+        "end_id": 222,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 248,
+        "end_id": 355,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 382,
+        "end_id": 445,
+        "tag": "turn page"
+      }
+    ],
+    "37": [
+      {
+        "begin_id": 91,
+        "end_id": 181,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 186,
+        "end_id": 310,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 341,
+        "end_id": 416,
+        "tag": "turn page"
+      }
+    ],
+    "38": [
+      {
+        "begin_id": 97,
+        "end_id": 224,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 229,
+        "end_id": 333,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 382,
+        "end_id": 452,
+        "tag": "turn page"
+      }
+    ],
+    "39": [
+      {
+        "begin_id": 93,
+        "end_id": 213,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 218,
+        "end_id": 341,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 389,
+        "end_id": 456,
+        "tag": "turn page"
+      }
+    ],
+    "40": [
+      {
+        "begin_id": 92,
+        "end_id": 197,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 202,
+        "end_id": 321,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 368,
+        "end_id": 443,
+        "tag": "turn page"
+      }
+    ],
+    "41": [
+      {
+        "begin_id": 91,
+        "end_id": 207,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 212,
+        "end_id": 310,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 348,
+        "end_id": 509,
+        "tag": "turn page"
+      }
+    ],
+    "42": [
+      {
+        "begin_id": 88,
+        "end_id": 211,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 216,
+        "end_id": 344,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 388,
+        "end_id": 461,
+        "tag": "turn page"
+      }
+    ],
+    "43": [
+      {
+        "begin_id": 92,
+        "end_id": 197,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 202,
+        "end_id": 327,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 366,
+        "end_id": 440,
+        "tag": "turn page"
+      }
+    ],
+    "44": [
+      {
+        "begin_id": 83,
+        "end_id": 207,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 233,
+        "end_id": 351,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 390,
+        "end_id": 466,
+        "tag": "turn page"
+      }
+    ],
+    "45": [
+      {
+        "begin_id": 111,
+        "end_id": 220,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 246,
+        "end_id": 392,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 423,
+        "end_id": 497,
+        "tag": "turn page"
+      }
+    ],
+    "46": [
+      {
+        "begin_id": 104,
+        "end_id": 211,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 216,
+        "end_id": 341,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 372,
+        "end_id": 440,
+        "tag": "turn page"
+      }
+    ],
+    "47": [
+      {
+        "begin_id": 103,
+        "end_id": 221,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 226,
+        "end_id": 372,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 405,
+        "end_id": 485,
+        "tag": "turn page"
+      }
+    ],
+    "48": [
+      {
+        "begin_id": 118,
+        "end_id": 236,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 262,
+        "end_id": 407,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 436,
+        "end_id": 507,
+        "tag": "turn page"
+      }
+    ],
+    "49": [
+      {
+        "begin_id": 104,
+        "end_id": 221,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 247,
+        "end_id": 401,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 438,
+        "end_id": 524,
+        "tag": "turn page"
+      }
+    ],
+    "50": [
+      {
+        "begin_id": 128,
+        "end_id": 248,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 274,
+        "end_id": 414,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 455,
+        "end_id": 550,
+        "tag": "turn page"
+      }
+    ],
+    "51": [
+      {
+        "begin_id": 123,
+        "end_id": 215,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 241,
+        "end_id": 383,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 439,
+        "end_id": 524,
+        "tag": "turn page"
+      }
+    ],
+    "52": [
+      {
+        "begin_id": 101,
+        "end_id": 216,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 242,
+        "end_id": 374,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 423,
+        "end_id": 521,
+        "tag": "turn page"
+      }
+    ],
+    "53": [
+      {
+        "begin_id": 104,
+        "end_id": 206,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 232,
+        "end_id": 335,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 380,
+        "end_id": 458,
+        "tag": "turn page"
+      }
+    ],
+    "54": [
+      {
+        "begin_id": 123,
+        "end_id": 280,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 306,
+        "end_id": 419,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 459,
+        "end_id": 549,
+        "tag": "turn page"
+      }
+    ],
+    "55": [
+      {
+        "begin_id": 119,
+        "end_id": 225,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 251,
+        "end_id": 382,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 421,
+        "end_id": 494,
+        "tag": "turn page"
+      }
+    ],
+    "56": [
+      {
+        "begin_id": 110,
+        "end_id": 245,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 271,
+        "end_id": 418,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 456,
+        "end_id": 528,
+        "tag": "turn page"
+      }
+    ],
+    "57": [
+      {
+        "begin_id": 96,
+        "end_id": 219,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 245,
+        "end_id": 385,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 430,
+        "end_id": 484,
+        "tag": "turn page"
+      }
+    ],
+    "58": [
+      {
+        "begin_id": 91,
+        "end_id": 206,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 232,
+        "end_id": 373,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 411,
+        "end_id": 481,
+        "tag": "turn page"
+      }
+    ],
+    "59": [
+      {
+        "begin_id": 124,
+        "end_id": 246,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 272,
+        "end_id": 412,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 450,
+        "end_id": 523,
+        "tag": "turn page"
+      }
+    ],
+    "60": [
+      {
+        "begin_id": 103,
+        "end_id": 225,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 251,
+        "end_id": 403,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 432,
+        "end_id": 514,
+        "tag": "turn page"
+      }
+    ],
+    "61": [
+      {
+        "begin_id": 97,
+        "end_id": 224,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 250,
+        "end_id": 393,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 435,
+        "end_id": 527,
+        "tag": "turn page"
+      }
+    ],
+    "62": [
+      {
+        "begin_id": 99,
+        "end_id": 216,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 242,
+        "end_id": 381,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 425,
+        "end_id": 499,
+        "tag": "turn page"
+      }
+    ],
+    "63": [
+      {
+        "begin_id": 100,
+        "end_id": 212,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 238,
+        "end_id": 394,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 440,
+        "end_id": 516,
+        "tag": "turn page"
+      }
+    ],
+    "64": [
+      {
+        "begin_id": 80,
+        "end_id": 222,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 227,
+        "end_id": 367,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 418,
+        "end_id": 527,
+        "tag": "turn page"
+      }
+    ],
+    "65": [
+      {
+        "begin_id": 102,
+        "end_id": 234,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 260,
+        "end_id": 423,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 460,
+        "end_id": 556,
+        "tag": "turn page"
+      }
+    ],
+    "66": [
+      {
+        "begin_id": 113,
+        "end_id": 247,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 273,
+        "end_id": 422,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 467,
+        "end_id": 560,
+        "tag": "turn page"
+      }
+    ],
+    "67": [
+      {
+        "begin_id": 122,
+        "end_id": 241,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 267,
+        "end_id": 416,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 461,
+        "end_id": 537,
+        "tag": "turn page"
+      }
+    ],
+    "68": [
+      {
+        "begin_id": 105,
+        "end_id": 259,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 285,
+        "end_id": 433,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 478,
+        "end_id": 559,
+        "tag": "turn page"
+      }
+    ],
+    "69": [
+      {
+        "begin_id": 102,
+        "end_id": 234,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 260,
+        "end_id": 401,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 445,
+        "end_id": 590,
+        "tag": "turn page"
+      }
+    ],
+    "70": [
+      {
+        "begin_id": 102,
+        "end_id": 207,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 233,
+        "end_id": 377,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 411,
+        "end_id": 503,
+        "tag": "turn page"
+      }
+    ],
+    "71": [
+      {
+        "begin_id": 118,
+        "end_id": 221,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 247,
+        "end_id": 392,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 439,
+        "end_id": 525,
+        "tag": "turn page"
+      }
+    ],
+    "72": [
+      {
+        "begin_id": 117,
+        "end_id": 241,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 267,
+        "end_id": 383,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 419,
+        "end_id": 490,
+        "tag": "turn page"
+      }
+    ],
+    "73": [
+      {
+        "begin_id": 112,
+        "end_id": 246,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 272,
+        "end_id": 406,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 459,
+        "end_id": 559,
+        "tag": "turn page"
+      }
+    ],
+    "74": [
+      {
+        "begin_id": 128,
+        "end_id": 231,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 257,
+        "end_id": 400,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 441,
+        "end_id": 514,
+        "tag": "turn page"
+      }
+    ],
+    "75": [
+      {
+        "begin_id": 117,
+        "end_id": 234,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 260,
+        "end_id": 387,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 430,
+        "end_id": 513,
+        "tag": "turn page"
+      }
+    ],
+    "76": [
+      {
+        "begin_id": 115,
+        "end_id": 248,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 274,
+        "end_id": 408,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 462,
+        "end_id": 538,
+        "tag": "turn page"
+      }
+    ],
+    "77": [
+      {
+        "begin_id": 112,
+        "end_id": 233,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 259,
+        "end_id": 390,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 430,
+        "end_id": 513,
+        "tag": "turn page"
+      }
+    ],
+    "78": [
+      {
+        "begin_id": 85,
+        "end_id": 189,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 194,
+        "end_id": 341,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 381,
+        "end_id": 456,
+        "tag": "turn page"
+      }
+    ],
+    "79": [
+      {
+        "begin_id": 107,
+        "end_id": 208,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 234,
+        "end_id": 359,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 393,
+        "end_id": 459,
+        "tag": "turn page"
+      }
+    ],
+    "80": [
+      {
+        "begin_id": 117,
+        "end_id": 233,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 259,
+        "end_id": 401,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 433,
+        "end_id": 514,
+        "tag": "turn page"
+      }
+    ],
+    "81": [
+      {
+        "begin_id": 122,
+        "end_id": 247,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 273,
+        "end_id": 424,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 458,
+        "end_id": 531,
+        "tag": "turn page"
+      }
+    ],
+    "82": [
+      {
+        "begin_id": 118,
+        "end_id": 246,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 272,
+        "end_id": 442,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 467,
+        "end_id": 550,
+        "tag": "turn page"
+      }
+    ],
+    "83": [
+      {
+        "begin_id": 110,
+        "end_id": 223,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 249,
+        "end_id": 391,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 434,
+        "end_id": 519,
+        "tag": "turn page"
+      }
+    ],
+    "84": [
+      {
+        "begin_id": 118,
+        "end_id": 229,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 255,
+        "end_id": 407,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 439,
+        "end_id": 518,
+        "tag": "turn page"
+      }
+    ],
+    "85": [
+      {
+        "begin_id": 104,
+        "end_id": 222,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 227,
+        "end_id": 348,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 381,
+        "end_id": 465,
+        "tag": "turn page"
+      }
+    ],
+    "86": [
+      {
+        "begin_id": 96,
+        "end_id": 215,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 220,
+        "end_id": 342,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 371,
+        "end_id": 455,
+        "tag": "turn page"
+      }
+    ],
+    "87": [
+      {
+        "begin_id": 126,
+        "end_id": 233,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 259,
+        "end_id": 398,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 438,
+        "end_id": 507,
+        "tag": "turn page"
+      }
+    ],
+    "88": [
+      {
+        "begin_id": 125,
+        "end_id": 247,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 273,
+        "end_id": 414,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 462,
+        "end_id": 553,
+        "tag": "turn page"
+      }
+    ],
+    "89": [
+      {
+        "begin_id": 121,
+        "end_id": 220,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 246,
+        "end_id": 372,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 410,
+        "end_id": 497,
+        "tag": "turn page"
+      }
+    ],
+    "90": [
+      {
+        "begin_id": 116,
+        "end_id": 225,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 251,
+        "end_id": 391,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 423,
+        "end_id": 509,
+        "tag": "turn page"
+      }
+    ],
+    "91": [
+      {
+        "begin_id": 119,
+        "end_id": 241,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 267,
+        "end_id": 421,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 442,
+        "end_id": 523,
+        "tag": "turn page"
+      }
+    ],
+    "92": [
+      {
+        "begin_id": 136,
+        "end_id": 272,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 298,
+        "end_id": 461,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 493,
+        "end_id": 584,
+        "tag": "turn page"
+      }
+    ]
+  }
+}

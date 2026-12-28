@@ -1,0 +1,53 @@
+{
+  "name": "Ingredient rinsing",
+  "gesture_profile": "ingredient_rinsing.json",
+  "stages": [
+    {
+      "prompt": "Turn on the tap.",
+      "observed_gestures": [
+        0,
+        3
+      ]
+    },
+    {
+      "prompt": "Turn off the tap.",
+      "observed_gestures": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "prompt": "Rinse the rice.",
+      "observed_gestures": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "prompt": "Pour out the water.",
+      "observed_gestures": [
+        0,
+        2
+      ]
+    }
+  ],
+  "rl": {
+    "learning_starts": 200,
+    "actor_starts": 200,
+    "critic_warmup": 500,
+    "batch_size": 128,
+    "actor_std": 0.01,
+    "reference_dropout": 0.0,
+    "intervention_bc_weight": 16.0,
+    "residual_smoothness_weight": 0.1,
+    "max_action_delta": 0.2,
+    "actor_residual_ema": 0.0,
+    "actor_delta_scale": 0.5,
+    "publish_interval": 25,
+    "save_interval": 1000,
+    "wait_for_publish": true
+  }
+}

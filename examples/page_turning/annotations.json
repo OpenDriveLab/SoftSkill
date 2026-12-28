@@ -1,0 +1,26 @@
+{
+  "tags": [
+    "openbook",
+    "bookmark",
+    "turn page"
+  ],
+  "clips": {
+    "0": [
+      {
+        "begin_id": 91,
+        "end_id": 181,
+        "tag": "openbook"
+      },
+      {
+        "begin_id": 186,
+        "end_id": 310,
+        "tag": "bookmark"
+      },
+      {
+        "begin_id": 341,
+        "end_id": 416,
+        "tag": "turn page"
+      }
+    ]
+  }
+}

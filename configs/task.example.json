@@ -1,0 +1,8 @@
+{
+  "name": "Sort blocks",
+  "gesture_profile": null,
+  "stages": [
+    {"prompt": "Pick up the block."},
+    {"prompt": "Place the block in the tray."}
+  ]
+}

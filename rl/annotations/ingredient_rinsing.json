@@ -1,0 +1,2210 @@
+{
+  "tags": [
+    "turn on faucet",
+    "turn off faucet",
+    "wash rice",
+    "pour out water"
+  ],
+  "clips": {
+    "0": [
+      {
+        "begin_id": 40,
+        "end_id": 200,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 230,
+        "end_id": 380,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 460,
+        "end_id": 626,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 627,
+        "end_id": 800,
+        "tag": "pour out water"
+      }
+    ],
+    "1": [
+      {
+        "begin_id": 43,
+        "end_id": 205,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 215,
+        "end_id": 355,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 445,
+        "end_id": 616,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 617,
+        "end_id": 825,
+        "tag": "pour out water"
+      }
+    ],
+    "2": [
+      {
+        "begin_id": 52,
+        "end_id": 225,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 230,
+        "end_id": 410,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 490,
+        "end_id": 660,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 661,
+        "end_id": 840,
+        "tag": "pour out water"
+      }
+    ],
+    "3": [
+      {
+        "begin_id": 51,
+        "end_id": 215,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 220,
+        "end_id": 380,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 440,
+        "end_id": 608,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 609,
+        "end_id": 805,
+        "tag": "pour out water"
+      }
+    ],
+    "4": [
+      {
+        "begin_id": 52,
+        "end_id": 235,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 250,
+        "end_id": 385,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 465,
+        "end_id": 624,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 625,
+        "end_id": 805,
+        "tag": "pour out water"
+      }
+    ],
+    "5": [
+      {
+        "begin_id": 65,
+        "end_id": 230,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 235,
+        "end_id": 405,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 460,
+        "end_id": 623,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 624,
+        "end_id": 800,
+        "tag": "pour out water"
+      }
+    ],
+    "6": [
+      {
+        "begin_id": 56,
+        "end_id": 205,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 215,
+        "end_id": 370,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 445,
+        "end_id": 605,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 606,
+        "end_id": 735,
+        "tag": "pour out water"
+      }
+    ],
+    "7": [
+      {
+        "begin_id": 53,
+        "end_id": 215,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 225,
+        "end_id": 365,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 445,
+        "end_id": 583,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 584,
+        "end_id": 760,
+        "tag": "pour out water"
+      }
+    ],
+    "8": [
+      {
+        "begin_id": 29,
+        "end_id": 195,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 205,
+        "end_id": 345,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 405,
+        "end_id": 552,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 553,
+        "end_id": 710,
+        "tag": "pour out water"
+      }
+    ],
+    "9": [
+      {
+        "begin_id": 61,
+        "end_id": 240,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 250,
+        "end_id": 415,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 485,
+        "end_id": 633,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 634,
+        "end_id": 790,
+        "tag": "pour out water"
+      }
+    ],
+    "10": [
+      {
+        "begin_id": 25,
+        "end_id": 175,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 185,
+        "end_id": 335,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 415,
+        "end_id": 557,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 558,
+        "end_id": 745,
+        "tag": "pour out water"
+      }
+    ],
+    "11": [
+      {
+        "begin_id": 54,
+        "end_id": 205,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 215,
+        "end_id": 360,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 450,
+        "end_id": 596,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 597,
+        "end_id": 740,
+        "tag": "pour out water"
+      }
+    ],
+    "12": [
+      {
+        "begin_id": 67,
+        "end_id": 250,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 260,
+        "end_id": 420,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 475,
+        "end_id": 620,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 621,
+        "end_id": 775,
+        "tag": "pour out water"
+      }
+    ],
+    "13": [
+      {
+        "begin_id": 48,
+        "end_id": 210,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 220,
+        "end_id": 400,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 460,
+        "end_id": 600,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 601,
+        "end_id": 760,
+        "tag": "pour out water"
+      }
+    ],
+    "14": [
+      {
+        "begin_id": 51,
+        "end_id": 245,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 260,
+        "end_id": 410,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 450,
+        "end_id": 599,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 600,
+        "end_id": 765,
+        "tag": "pour out water"
+      }
+    ],
+    "15": [
+      {
+        "begin_id": 48,
+        "end_id": 235,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 260,
+        "end_id": 445,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 500,
+        "end_id": 638,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 639,
+        "end_id": 805,
+        "tag": "pour out water"
+      }
+    ],
+    "16": [
+      {
+        "begin_id": 42,
+        "end_id": 225,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 260,
+        "end_id": 440,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 500,
+        "end_id": 658,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 659,
+        "end_id": 845,
+        "tag": "pour out water"
+      }
+    ],
+    "17": [
+      {
+        "begin_id": 57,
+        "end_id": 245,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 265,
+        "end_id": 435,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 530,
+        "end_id": 685,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 686,
+        "end_id": 850,
+        "tag": "pour out water"
+      }
+    ],
+    "18": [
+      {
+        "begin_id": 52,
+        "end_id": 220,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 230,
+        "end_id": 350,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 435,
+        "end_id": 598,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 599,
+        "end_id": 750,
+        "tag": "pour out water"
+      }
+    ],
+    "19": [
+      {
+        "begin_id": 37,
+        "end_id": 195,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 215,
+        "end_id": 340,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 415,
+        "end_id": 554,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 555,
+        "end_id": 725,
+        "tag": "pour out water"
+      }
+    ],
+    "20": [
+      {
+        "begin_id": 76,
+        "end_id": 280,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 290,
+        "end_id": 450,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 500,
+        "end_id": 660,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 661,
+        "end_id": 815,
+        "tag": "pour out water"
+      }
+    ],
+    "21": [
+      {
+        "begin_id": 51,
+        "end_id": 225,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 235,
+        "end_id": 385,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 435,
+        "end_id": 583,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 584,
+        "end_id": 775,
+        "tag": "pour out water"
+      }
+    ],
+    "22": [
+      {
+        "begin_id": 50,
+        "end_id": 225,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 245,
+        "end_id": 385,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 455,
+        "end_id": 607,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 608,
+        "end_id": 770,
+        "tag": "pour out water"
+      }
+    ],
+    "23": [
+      {
+        "begin_id": 40,
+        "end_id": 200,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 215,
+        "end_id": 345,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 410,
+        "end_id": 558,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 559,
+        "end_id": 735,
+        "tag": "pour out water"
+      }
+    ],
+    "24": [
+      {
+        "begin_id": 65,
+        "end_id": 220,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 235,
+        "end_id": 375,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 440,
+        "end_id": 590,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 591,
+        "end_id": 795,
+        "tag": "pour out water"
+      }
+    ],
+    "25": [
+      {
+        "begin_id": 47,
+        "end_id": 220,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 230,
+        "end_id": 370,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 465,
+        "end_id": 614,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 615,
+        "end_id": 770,
+        "tag": "pour out water"
+      }
+    ],
+    "26": [
+      {
+        "begin_id": 42,
+        "end_id": 185,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 200,
+        "end_id": 315,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 405,
+        "end_id": 536,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 537,
+        "end_id": 695,
+        "tag": "pour out water"
+      }
+    ],
+    "27": [
+      {
+        "begin_id": 64,
+        "end_id": 265,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 275,
+        "end_id": 420,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 485,
+        "end_id": 645,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 646,
+        "end_id": 850,
+        "tag": "pour out water"
+      }
+    ],
+    "28": [
+      {
+        "begin_id": 65,
+        "end_id": 255,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 265,
+        "end_id": 445,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 545,
+        "end_id": 699,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 700,
+        "end_id": 840,
+        "tag": "pour out water"
+      }
+    ],
+    "29": [
+      {
+        "begin_id": 47,
+        "end_id": 235,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 245,
+        "end_id": 365,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 445,
+        "end_id": 659,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 660,
+        "end_id": 850,
+        "tag": "pour out water"
+      }
+    ],
+    "30": [
+      {
+        "begin_id": 62,
+        "end_id": 225,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 235,
+        "end_id": 355,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 440,
+        "end_id": 575,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 576,
+        "end_id": 725,
+        "tag": "pour out water"
+      }
+    ],
+    "31": [
+      {
+        "begin_id": 38,
+        "end_id": 210,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 220,
+        "end_id": 360,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 490,
+        "end_id": 649,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 650,
+        "end_id": 820,
+        "tag": "pour out water"
+      }
+    ],
+    "32": [
+      {
+        "begin_id": 40,
+        "end_id": 215,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 225,
+        "end_id": 360,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 445,
+        "end_id": 612,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 613,
+        "end_id": 830,
+        "tag": "pour out water"
+      }
+    ],
+    "33": [
+      {
+        "begin_id": 81,
+        "end_id": 280,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 290,
+        "end_id": 450,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 550,
+        "end_id": 699,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 700,
+        "end_id": 845,
+        "tag": "pour out water"
+      }
+    ],
+    "34": [
+      {
+        "begin_id": 48,
+        "end_id": 230,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 245,
+        "end_id": 405,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 485,
+        "end_id": 637,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 638,
+        "end_id": 805,
+        "tag": "pour out water"
+      }
+    ],
+    "35": [
+      {
+        "begin_id": 57,
+        "end_id": 235,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 245,
+        "end_id": 360,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 435,
+        "end_id": 591,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 592,
+        "end_id": 780,
+        "tag": "pour out water"
+      }
+    ],
+    "36": [
+      {
+        "begin_id": 43,
+        "end_id": 250,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 265,
+        "end_id": 390,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 445,
+        "end_id": 589,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 590,
+        "end_id": 730,
+        "tag": "pour out water"
+      }
+    ],
+    "37": [
+      {
+        "begin_id": 72,
+        "end_id": 260,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 270,
+        "end_id": 440,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 505,
+        "end_id": 673,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 674,
+        "end_id": 895,
+        "tag": "pour out water"
+      }
+    ],
+    "38": [
+      {
+        "begin_id": 37,
+        "end_id": 220,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 235,
+        "end_id": 410,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 490,
+        "end_id": 649,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 650,
+        "end_id": 865,
+        "tag": "pour out water"
+      }
+    ],
+    "39": [
+      {
+        "begin_id": 51,
+        "end_id": 235,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 250,
+        "end_id": 380,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 455,
+        "end_id": 593,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 594,
+        "end_id": 740,
+        "tag": "pour out water"
+      }
+    ],
+    "40": [
+      {
+        "begin_id": 53,
+        "end_id": 235,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 245,
+        "end_id": 395,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 480,
+        "end_id": 625,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 626,
+        "end_id": 795,
+        "tag": "pour out water"
+      }
+    ],
+    "41": [
+      {
+        "begin_id": 36,
+        "end_id": 225,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 235,
+        "end_id": 410,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 450,
+        "end_id": 601,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 602,
+        "end_id": 800,
+        "tag": "pour out water"
+      }
+    ],
+    "42": [
+      {
+        "begin_id": 57,
+        "end_id": 285,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 295,
+        "end_id": 455,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 520,
+        "end_id": 681,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 682,
+        "end_id": 880,
+        "tag": "pour out water"
+      }
+    ],
+    "43": [
+      {
+        "begin_id": 45,
+        "end_id": 245,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 255,
+        "end_id": 440,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 525,
+        "end_id": 677,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 678,
+        "end_id": 875,
+        "tag": "pour out water"
+      }
+    ],
+    "44": [
+      {
+        "begin_id": 35,
+        "end_id": 215,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 225,
+        "end_id": 375,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 455,
+        "end_id": 603,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 604,
+        "end_id": 800,
+        "tag": "pour out water"
+      }
+    ],
+    "45": [
+      {
+        "begin_id": 60,
+        "end_id": 280,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 290,
+        "end_id": 415,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 510,
+        "end_id": 656,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 657,
+        "end_id": 875,
+        "tag": "pour out water"
+      }
+    ],
+    "46": [
+      {
+        "begin_id": 99,
+        "end_id": 315,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 325,
+        "end_id": 465,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 570,
+        "end_id": 691,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 692,
+        "end_id": 870,
+        "tag": "pour out water"
+      }
+    ],
+    "47": [
+      {
+        "begin_id": 60,
+        "end_id": 230,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 240,
+        "end_id": 405,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 505,
+        "end_id": 672,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 673,
+        "end_id": 840,
+        "tag": "pour out water"
+      }
+    ],
+    "48": [
+      {
+        "begin_id": 66,
+        "end_id": 245,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 270,
+        "end_id": 475,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 530,
+        "end_id": 695,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 696,
+        "end_id": 895,
+        "tag": "pour out water"
+      }
+    ],
+    "49": [
+      {
+        "begin_id": 46,
+        "end_id": 225,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 235,
+        "end_id": 360,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 465,
+        "end_id": 612,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 613,
+        "end_id": 820,
+        "tag": "pour out water"
+      }
+    ],
+    "50": [
+      {
+        "begin_id": 38,
+        "end_id": 200,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 210,
+        "end_id": 335,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 455,
+        "end_id": 592,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 593,
+        "end_id": 775,
+        "tag": "pour out water"
+      }
+    ],
+    "51": [
+      {
+        "begin_id": 50,
+        "end_id": 245,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 270,
+        "end_id": 480,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 540,
+        "end_id": 680,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 681,
+        "end_id": 900,
+        "tag": "pour out water"
+      }
+    ],
+    "52": [
+      {
+        "begin_id": 48,
+        "end_id": 230,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 240,
+        "end_id": 415,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 500,
+        "end_id": 654,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 655,
+        "end_id": 860,
+        "tag": "pour out water"
+      }
+    ],
+    "53": [
+      {
+        "begin_id": 42,
+        "end_id": 235,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 245,
+        "end_id": 375,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 490,
+        "end_id": 640,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 641,
+        "end_id": 840,
+        "tag": "pour out water"
+      }
+    ],
+    "54": [
+      {
+        "begin_id": 20,
+        "end_id": 240,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 250,
+        "end_id": 390,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 480,
+        "end_id": 624,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 625,
+        "end_id": 860,
+        "tag": "pour out water"
+      }
+    ],
+    "55": [
+      {
+        "begin_id": 77,
+        "end_id": 300,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 310,
+        "end_id": 530,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 610,
+        "end_id": 768,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 769,
+        "end_id": 985,
+        "tag": "pour out water"
+      }
+    ],
+    "56": [
+      {
+        "begin_id": 55,
+        "end_id": 280,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 290,
+        "end_id": 495,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 610,
+        "end_id": 767,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 768,
+        "end_id": 980,
+        "tag": "pour out water"
+      }
+    ],
+    "57": [
+      {
+        "begin_id": 52,
+        "end_id": 230,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 240,
+        "end_id": 395,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 470,
+        "end_id": 619,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 620,
+        "end_id": 815,
+        "tag": "pour out water"
+      }
+    ],
+    "58": [
+      {
+        "begin_id": 49,
+        "end_id": 240,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 250,
+        "end_id": 400,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 520,
+        "end_id": 682,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 683,
+        "end_id": 895,
+        "tag": "pour out water"
+      }
+    ],
+    "59": [
+      {
+        "begin_id": 45,
+        "end_id": 230,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 280,
+        "end_id": 425,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 515,
+        "end_id": 656,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 657,
+        "end_id": 925,
+        "tag": "pour out water"
+      }
+    ],
+    "60": [
+      {
+        "begin_id": 53,
+        "end_id": 235,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 245,
+        "end_id": 385,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 480,
+        "end_id": 652,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 653,
+        "end_id": 860,
+        "tag": "pour out water"
+      }
+    ],
+    "61": [
+      {
+        "begin_id": 39,
+        "end_id": 210,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 230,
+        "end_id": 390,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 500,
+        "end_id": 642,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 643,
+        "end_id": 885,
+        "tag": "pour out water"
+      }
+    ],
+    "62": [
+      {
+        "begin_id": 60,
+        "end_id": 280,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 295,
+        "end_id": 470,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 595,
+        "end_id": 742,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 743,
+        "end_id": 950,
+        "tag": "pour out water"
+      }
+    ],
+    "63": [
+      {
+        "begin_id": 48,
+        "end_id": 260,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 270,
+        "end_id": 425,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 505,
+        "end_id": 648,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 649,
+        "end_id": 860,
+        "tag": "pour out water"
+      }
+    ],
+    "64": [
+      {
+        "begin_id": 86,
+        "end_id": 280,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 320,
+        "end_id": 520,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 645,
+        "end_id": 819,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 820,
+        "end_id": 1105,
+        "tag": "pour out water"
+      }
+    ],
+    "65": [
+      {
+        "begin_id": 57,
+        "end_id": 250,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 265,
+        "end_id": 455,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 530,
+        "end_id": 680,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 681,
+        "end_id": 930,
+        "tag": "pour out water"
+      }
+    ],
+    "66": [
+      {
+        "begin_id": 56,
+        "end_id": 240,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 255,
+        "end_id": 420,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 485,
+        "end_id": 628,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 629,
+        "end_id": 850,
+        "tag": "pour out water"
+      }
+    ],
+    "67": [
+      {
+        "begin_id": 40,
+        "end_id": 205,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 225,
+        "end_id": 425,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 480,
+        "end_id": 615,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 616,
+        "end_id": 825,
+        "tag": "pour out water"
+      }
+    ],
+    "68": [
+      {
+        "begin_id": 47,
+        "end_id": 235,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 245,
+        "end_id": 465,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 535,
+        "end_id": 674,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 675,
+        "end_id": 855,
+        "tag": "pour out water"
+      }
+    ],
+    "69": [
+      {
+        "begin_id": 55,
+        "end_id": 240,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 255,
+        "end_id": 440,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 525,
+        "end_id": 669,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 670,
+        "end_id": 835,
+        "tag": "pour out water"
+      }
+    ],
+    "70": [
+      {
+        "begin_id": 70,
+        "end_id": 240,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 270,
+        "end_id": 495,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 565,
+        "end_id": 712,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 713,
+        "end_id": 925,
+        "tag": "pour out water"
+      }
+    ],
+    "71": [
+      {
+        "begin_id": 24,
+        "end_id": 195,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 220,
+        "end_id": 450,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 505,
+        "end_id": 657,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 658,
+        "end_id": 865,
+        "tag": "pour out water"
+      }
+    ],
+    "72": [
+      {
+        "begin_id": 41,
+        "end_id": 220,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 235,
+        "end_id": 400,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 515,
+        "end_id": 659,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 660,
+        "end_id": 895,
+        "tag": "pour out water"
+      }
+    ],
+    "73": [
+      {
+        "begin_id": 42,
+        "end_id": 250,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 265,
+        "end_id": 480,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 575,
+        "end_id": 724,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 725,
+        "end_id": 970,
+        "tag": "pour out water"
+      }
+    ],
+    "74": [
+      {
+        "begin_id": 46,
+        "end_id": 235,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 245,
+        "end_id": 440,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 550,
+        "end_id": 697,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 698,
+        "end_id": 915,
+        "tag": "pour out water"
+      }
+    ],
+    "75": [
+      {
+        "begin_id": 28,
+        "end_id": 195,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 205,
+        "end_id": 355,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 465,
+        "end_id": 613,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 614,
+        "end_id": 815,
+        "tag": "pour out water"
+      }
+    ],
+    "76": [
+      {
+        "begin_id": 61,
+        "end_id": 235,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 245,
+        "end_id": 415,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 505,
+        "end_id": 643,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 644,
+        "end_id": 835,
+        "tag": "pour out water"
+      }
+    ],
+    "77": [
+      {
+        "begin_id": 39,
+        "end_id": 205,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 215,
+        "end_id": 360,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 440,
+        "end_id": 593,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 594,
+        "end_id": 800,
+        "tag": "pour out water"
+      }
+    ],
+    "78": [
+      {
+        "begin_id": 45,
+        "end_id": 215,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 225,
+        "end_id": 380,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 425,
+        "end_id": 572,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 573,
+        "end_id": 785,
+        "tag": "pour out water"
+      }
+    ],
+    "79": [
+      {
+        "begin_id": 39,
+        "end_id": 185,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 210,
+        "end_id": 360,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 460,
+        "end_id": 608,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 609,
+        "end_id": 805,
+        "tag": "pour out water"
+      }
+    ],
+    "80": [
+      {
+        "begin_id": 39,
+        "end_id": 240,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 250,
+        "end_id": 380,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 510,
+        "end_id": 653,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 654,
+        "end_id": 830,
+        "tag": "pour out water"
+      }
+    ],
+    "81": [
+      {
+        "begin_id": 65,
+        "end_id": 250,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 260,
+        "end_id": 460,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 565,
+        "end_id": 722,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 723,
+        "end_id": 955,
+        "tag": "pour out water"
+      }
+    ],
+    "82": [
+      {
+        "begin_id": 48,
+        "end_id": 255,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 265,
+        "end_id": 410,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 510,
+        "end_id": 673,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 674,
+        "end_id": 895,
+        "tag": "pour out water"
+      }
+    ],
+    "83": [
+      {
+        "begin_id": 42,
+        "end_id": 215,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 225,
+        "end_id": 375,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 460,
+        "end_id": 605,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 606,
+        "end_id": 785,
+        "tag": "pour out water"
+      }
+    ],
+    "84": [
+      {
+        "begin_id": 42,
+        "end_id": 205,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 215,
+        "end_id": 335,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 415,
+        "end_id": 558,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 559,
+        "end_id": 755,
+        "tag": "pour out water"
+      }
+    ],
+    "85": [
+      {
+        "begin_id": 32,
+        "end_id": 225,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 235,
+        "end_id": 395,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 465,
+        "end_id": 608,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 609,
+        "end_id": 785,
+        "tag": "pour out water"
+      }
+    ],
+    "86": [
+      {
+        "begin_id": 29,
+        "end_id": 260,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 270,
+        "end_id": 450,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 500,
+        "end_id": 644,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 645,
+        "end_id": 800,
+        "tag": "pour out water"
+      }
+    ],
+    "87": [
+      {
+        "begin_id": 42,
+        "end_id": 225,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 240,
+        "end_id": 395,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 510,
+        "end_id": 661,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 662,
+        "end_id": 845,
+        "tag": "pour out water"
+      }
+    ],
+    "88": [
+      {
+        "begin_id": 71,
+        "end_id": 275,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 285,
+        "end_id": 470,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 540,
+        "end_id": 666,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 667,
+        "end_id": 835,
+        "tag": "pour out water"
+      }
+    ],
+    "89": [
+      {
+        "begin_id": 79,
+        "end_id": 245,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 255,
+        "end_id": 375,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 450,
+        "end_id": 584,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 585,
+        "end_id": 745,
+        "tag": "pour out water"
+      }
+    ],
+    "90": [
+      {
+        "begin_id": 35,
+        "end_id": 220,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 230,
+        "end_id": 365,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 455,
+        "end_id": 589,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 590,
+        "end_id": 775,
+        "tag": "pour out water"
+      }
+    ],
+    "91": [
+      {
+        "begin_id": 49,
+        "end_id": 205,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 215,
+        "end_id": 355,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 455,
+        "end_id": 596,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 597,
+        "end_id": 785,
+        "tag": "pour out water"
+      }
+    ],
+    "92": [
+      {
+        "begin_id": 26,
+        "end_id": 185,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 195,
+        "end_id": 360,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 435,
+        "end_id": 584,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 585,
+        "end_id": 755,
+        "tag": "pour out water"
+      }
+    ],
+    "93": [
+      {
+        "begin_id": 43,
+        "end_id": 200,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 210,
+        "end_id": 355,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 425,
+        "end_id": 569,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 570,
+        "end_id": 720,
+        "tag": "pour out water"
+      }
+    ],
+    "94": [
+      {
+        "begin_id": 36,
+        "end_id": 175,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 185,
+        "end_id": 315,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 400,
+        "end_id": 531,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 532,
+        "end_id": 700,
+        "tag": "pour out water"
+      }
+    ],
+    "95": [
+      {
+        "begin_id": 53,
+        "end_id": 255,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 265,
+        "end_id": 465,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 530,
+        "end_id": 672,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 673,
+        "end_id": 940,
+        "tag": "pour out water"
+      }
+    ],
+    "96": [
+      {
+        "begin_id": 54,
+        "end_id": 240,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 250,
+        "end_id": 420,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 480,
+        "end_id": 624,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 625,
+        "end_id": 805,
+        "tag": "pour out water"
+      }
+    ],
+    "97": [
+      {
+        "begin_id": 55,
+        "end_id": 215,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 235,
+        "end_id": 370,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 465,
+        "end_id": 598,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 599,
+        "end_id": 755,
+        "tag": "pour out water"
+      }
+    ],
+    "98": [
+      {
+        "begin_id": 44,
+        "end_id": 220,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 230,
+        "end_id": 350,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 420,
+        "end_id": 562,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 563,
+        "end_id": 715,
+        "tag": "pour out water"
+      }
+    ],
+    "99": [
+      {
+        "begin_id": 69,
+        "end_id": 205,
+        "tag": "turn on faucet"
+      },
+      {
+        "begin_id": 225,
+        "end_id": 360,
+        "tag": "turn off faucet"
+      },
+      {
+        "begin_id": 435,
+        "end_id": 568,
+        "tag": "wash rice"
+      },
+      {
+        "begin_id": 569,
+        "end_id": 720,
+        "tag": "pour out water"
+      }
+    ]
+  }
+}

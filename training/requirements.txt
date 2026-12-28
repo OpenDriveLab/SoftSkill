@@ -1,0 +1,13 @@
+-r ../inference/requirements-server.txt
+opencv-python-headless==4.11.0.86
+# Match the dataset API and checkpoint stack used by the dual-camera experiments.
+lerobot @ git+https://github.com/huggingface/lerobot.git@0cf864870cf29f4738d3ade893e6fd13fbd7cdb5
+torch==2.7.1
+torchvision==0.22.1
+torchcodec==0.4.0
+datasets==3.6.0
+pyarrow==20.0.0
+huggingface-hub==0.32.3
+pandas==2.2.3
+gcsfs==2025.3.0
+wandb==0.28.0

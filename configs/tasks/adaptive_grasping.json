@@ -1,0 +1,22 @@
+{
+  "name": "Adaptive grasping",
+  "gesture_profile": "adaptive_grasping.json",
+  "stages": [
+    {
+      "prompt": "Grab the object and place it into the basket",
+      "observed_gestures": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  ],
+  "rl": {
+    "learning_starts": 300,
+    "actor_starts": 0,
+    "actor_std": 1e-06,
+    "intervention_bc_weight": 1.0,
+    "max_action_delta": 0.04
+  }
+}

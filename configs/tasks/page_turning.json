@@ -1,0 +1,38 @@
+{
+  "name": "Bookmark-aware page turning",
+  "gesture_profile": "page_turning.json",
+  "stages": [
+    {
+      "prompt": "Open the book cover.",
+      "observed_gestures": [
+        0,
+        1
+      ]
+    },
+    {
+      "prompt": "Remove the bookmark.",
+      "observed_gestures": [
+        0,
+        2
+      ]
+    },
+    {
+      "prompt": "Turn the page.",
+      "observed_gestures": [
+        0,
+        2
+      ]
+    }
+  ],
+  "rl": {
+    "learning_starts": 500,
+    "actor_starts": [
+      0,
+      800,
+      800
+    ],
+    "actor_std": 1e-07,
+    "intervention_bc_weight": 80.0,
+    "max_action_delta": 0.5
+  }
+}

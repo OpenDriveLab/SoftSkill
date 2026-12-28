@@ -1,0 +1,4 @@
+# Additional packages for the ROS 2 softskill environment.
+msgpack==1.1.0
+pillow==11.2.1
+websockets==15.0.1

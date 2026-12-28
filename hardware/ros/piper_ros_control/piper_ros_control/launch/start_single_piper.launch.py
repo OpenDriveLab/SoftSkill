@@ -1,0 +1,90 @@
+import os
+
+from ament_index_python.packages import get_package_share_directory
+from launch import LaunchDescription
+from launch.actions import DeclareLaunchArgument
+from launch.conditions import IfCondition
+from launch.substitutions import Command, LaunchConfiguration
+from launch_ros.actions import Node
+from launch_ros.parameter_descriptions import ParameterValue
+
+
+def generate_launch_description():
+    log_level = "warn"
+    description_dir = get_package_share_directory("piper_description")
+    default_model_path = os.path.join(description_dir, "urdf", "piper_description.xacro")
+    model_arg = DeclareLaunchArgument(
+        name="model", default_value=str(default_model_path), description="Absolute path to robot urdf file"
+    )
+    use_rviz_arg = DeclareLaunchArgument(
+        "use_rviz",
+        default_value="true" if os.environ.get("DISPLAY") or os.environ.get("WAYLAND_DISPLAY") else "false",
+        description="Show live Piper feedback in RViz2 on a graphical desktop",
+    )
+    rviz_config_arg = DeclareLaunchArgument(
+        "rvizconfig",
+        default_value=os.path.join(description_dir, "rviz", "piper_ctrl.rviz"),
+        description="RViz2 display configuration",
+    )
+    # Define launch parameters
+    can_port_arg = DeclareLaunchArgument(
+        "can_port", default_value="can0", description="CAN port for the robot arm"
+    )
+    auto_enable_arg = DeclareLaunchArgument(
+        "auto_enable", default_value="true", description="Enable robot arm automatically"
+    )
+    gripper_exist_arg = DeclareLaunchArgument(
+        "gripper_exist", default_value="true", description="Gripper existence flag"
+    )
+    gripper_val_mutiple_arg = DeclareLaunchArgument(
+        "gripper_val_mutiple", default_value="2", description="gripper"
+    )
+
+    # Process the URDF file
+    robot_description = ParameterValue(Command(["xacro ", LaunchConfiguration("model")]), value_type=str)
+
+    # Robot State Publisher Node - publishes TF for arm + sensors
+    robot_state_publisher_node = Node(
+        package="robot_state_publisher",
+        executable="robot_state_publisher",
+        parameters=[{"robot_description": robot_description}],
+    )
+
+    # Define the robot arm node
+    piper_ctrl_node = Node(
+        package="piper_ros_control",
+        executable="piper_single_custom_ctrl",
+        name="piper_ctrl_single_custom_node",
+        output="screen",
+        parameters=[
+            {"can_port": LaunchConfiguration("can_port")},
+            {"auto_enable": LaunchConfiguration("auto_enable")},
+            {"gripper_val_mutiple": LaunchConfiguration("gripper_val_mutiple")},
+            {"gripper_exist": LaunchConfiguration("gripper_exist")},
+        ],
+        ros_arguments=["--log-level", log_level],
+        remappings=[("joint_states_single", "/joint_states")],
+    )
+
+    rviz_node = Node(
+        package="rviz2",
+        executable="rviz2",
+        arguments=["-d", LaunchConfiguration("rvizconfig")],
+        condition=IfCondition(LaunchConfiguration("use_rviz")),
+        output="screen",
+    )
+
+    return LaunchDescription(
+        [
+            model_arg,
+            use_rviz_arg,
+            rviz_config_arg,
+            can_port_arg,
+            auto_enable_arg,
+            gripper_exist_arg,
+            gripper_val_mutiple_arg,
+            robot_state_publisher_node,
+            piper_ctrl_node,
+            rviz_node,
+        ]
+    )

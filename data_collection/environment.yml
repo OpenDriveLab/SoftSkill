@@ -1,0 +1,21 @@
+name: softskill
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  # The Ubuntu 22.04 ROS 2 Humble bindings use CPython 3.10.
+  - python=3.10
+  - pip
+  - numpy=1.26.4
+  - scipy=1.15.2
+  - pinocchio=3.6.0
+  - casadi=3.7.2
+  - pyyaml=6.0
+  - pip:
+      - -r requirements.txt
+variables:
+  PYTHONNOUSERSITE: "1"
+  # Small IK solves run once per frame. Avoid a full thread pool per solve.
+  OMP_NUM_THREADS: "1"
+  OPENBLAS_NUM_THREADS: "1"
+  BLIS_NUM_THREADS: "1"
