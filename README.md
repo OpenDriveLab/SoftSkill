@@ -26,7 +26,7 @@ The paper compares fine-tuned π0.5 (SFT) with SoftSkill after online adaptation
 
 | Task | Adaptive grasping | Page turning | Ingredient rinsing |
 | :--- | :---: | :---: | :---: |
-| Video | <video src="https://ik.imagekit.io/ou1nk9ekk/7.mp4?tr=vc-h264" width="260" controls muted loop playsinline preload="metadata" aria-label="Adaptive grasping"></video> | <video src="https://ik.imagekit.io/ou1nk9ekk/8.mp4?tr=vc-h264" width="260" controls muted loop playsinline preload="metadata" aria-label="Page turning"></video> | <video src="https://opendrivelab.com/SoftSkill/rinsing.mp4" width="260" controls muted loop playsinline preload="metadata" aria-label="Ingredient rinsing"></video> |
+| Video | <video src="https://github.com/user-attachments/assets/e8f26462-8b79-4c34-9df9-4ce03b247179" width="260" controls muted loop playsinline preload="metadata" aria-label="Adaptive grasping"></video> | <video src="https://github.com/user-attachments/assets/4b8f8ce9-66af-4fb9-9a63-e4effea35ba7" width="260" controls muted loop playsinline preload="metadata" aria-label="Page turning"></video> | <video src="https://github.com/user-attachments/assets/1debb3cd-2acf-4226-923f-7a6f28c6c8c2" width="260" controls muted loop playsinline preload="metadata" aria-label="Ingredient rinsing"></video> |
 | π0.5 (SFT) | 25/30 (83.3%) | 24/30 (80.0%) | 16/30 (53.3%) |
 | **SoftSkill** | **30/30 (100%)** | **30/30 (100%)** | **28/30 (93.3%)** |
 
