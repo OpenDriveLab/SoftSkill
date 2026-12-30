@@ -6,6 +6,7 @@
 
 <p align="center">
   <a href="https://opendrivelab.com/SoftSkill">🌐 Website</a> |
+  <a href="https://arxiv.org/pdf/2612.47051">📄 Paper</a> |
   <a href="#-experiments">🎬 Experiments</a> |
   <a href="#-method">🧩 Method</a> |
   <a href="https://huggingface.co/datasets/OpenDriveLab-org/SoftSkill_dataset">🤗 Dataset</a> |
