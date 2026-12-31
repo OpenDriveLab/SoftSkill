@@ -456,6 +456,20 @@ bash rl/serve.sh --task "$TASK_NAME" --token-dir "${TOKEN_DIR:?Set TOKEN_DIR to 
 python3 rl/client.py --task "$TASK_NAME" --execute
 ```
 
+## 📚 Citation
+
+```bibtex
+@misc{wu2026unlockingreliabledexterousmanipulation,
+  title={Unlocking reliable dexterous manipulation from real-world online learning through a soft hand},
+  author={Longyan Wu and Jieji Ren and Jun Jiang and Chenghang Jiang and Xinyu Yang and Junxi Zhou and Ziye Wang and Bangjun Wang and Ran Huang and Ningbin Zhang and Zhenjie Yang and Hongyang Li and Guoying Gu},
+  year={2026},
+  eprint={2612.47051},
+  archivePrefix={arXiv},
+  primaryClass={cs.RO},
+  url={https://arxiv.org/abs/2612.47051},
+}
+```
+
 ## 📄 License
 
 SoftSkill's original code is licensed under the [Apache License 2.0](LICENSE). Third-party components retain their own terms. See [Third-party notices](THIRD_PARTY.md).
